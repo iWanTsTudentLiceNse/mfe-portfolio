@@ -1,0 +1,15 @@
+  Breakfast , 4800
+BUS, 1500
+
+ coffee , 3200
+Lunch, 8500
+  WATER, 0
+
+Snack , 2100
+ subway , 1550
+DINNER, 12000
+
+ Coffee, 2800
+BOOK , 16000
+ bus, 1500
+  Coupon , 0
